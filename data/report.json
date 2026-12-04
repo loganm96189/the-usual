@@ -1,10 +1,19 @@
 [
  {
-  "chain": "O'Charley's",
+  "chain": "Olive Garden",
   "tier": "casual",
   "locations": 0,
   "wikidata": [
-   "Q7071703"
+   "Q3045312"
+  ],
+  "sources": []
+ },
+ {
+  "chain": "LongHorn Steakhouse",
+  "tier": "casual",
+  "locations": 0,
+  "wikidata": [
+   "Q3259007"
   ],
   "sources": []
  },
@@ -25,15 +34,6 @@
   "sources": []
  },
  {
-  "chain": "On The Border",
-  "tier": "casual",
-  "locations": 0,
-  "wikidata": [
-   "Q7091305"
-  ],
-  "sources": []
- },
- {
   "chain": "Abuelo's",
   "tier": "casual",
   "locations": 0,
@@ -50,33 +50,6 @@
   "sources": []
  },
  {
-  "chain": "Chevys Fresh Mex",
-  "tier": "casual",
-  "locations": 0,
-  "wikidata": [
-   "Q5094466"
-  ],
-  "sources": []
- },
- {
-  "chain": "Smokey Bones",
-  "tier": "casual",
-  "locations": 0,
-  "wikidata": [
-   "Q7545962"
-  ],
-  "sources": []
- },
- {
-  "chain": "Old Chicago",
-  "tier": "casual",
-  "locations": 0,
-  "wikidata": [
-   "Q64411347"
-  ],
-  "sources": []
- },
- {
   "chain": "Hurricane Grill & Wings",
   "tier": "casual",
   "locations": 0,
@@ -86,20 +59,20 @@
   "sources": []
  },
  {
-  "chain": "Taco Mac",
+  "chain": "Mellow Mushroom",
   "tier": "casual",
   "locations": 0,
   "wikidata": [
-   "Q97355076"
+   "Q17021360"
   ],
   "sources": []
  },
  {
-  "chain": "Frisch's Big Boy",
+  "chain": "Cracker Barrel",
   "tier": "family",
   "locations": 0,
   "wikidata": [
-   "Q5504660"
+   "Q4492609"
   ],
   "sources": []
  },
@@ -129,11 +102,11 @@
   "sources": []
  },
  {
-  "chain": "Silver Diner",
+  "chain": "Mimi's Cafe",
   "tier": "family",
   "locations": 0,
   "wikidata": [
-   "Q7516006"
+   "Q17022081"
   ],
   "sources": []
  },
@@ -145,28 +118,19 @@
   "sources": []
  },
  {
-  "chain": "Seasons 52",
-  "tier": "polished",
-  "locations": 0,
-  "wikidata": [
-   "Q7441933"
-  ],
-  "sources": []
- },
- {
-  "chain": "Brio Italian Grille",
-  "tier": "polished",
-  "locations": 0,
-  "wikidata": [
-   "Q64055835"
-  ],
-  "sources": []
- },
- {
   "chain": "Grand Lux Cafe",
   "tier": "polished",
   "locations": 0,
   "wikidata": [],
+  "sources": []
+ },
+ {
+  "chain": "J. Alexander's",
+  "tier": "polished",
+  "locations": 0,
+  "wikidata": [
+   "Q16997495"
+  ],
   "sources": []
  },
  {
@@ -177,10 +141,21 @@
   "sources": []
  },
  {
-  "chain": "Granite City Food & Brewery",
+  "chain": "Cooper's Hawk Winery & Restaurants",
   "tier": "polished",
   "locations": 0,
-  "wikidata": [],
+  "wikidata": [
+   "Q17511079"
+  ],
+  "sources": []
+ },
+ {
+  "chain": "North Italia",
+  "tier": "polished",
+  "locations": 0,
+  "wikidata": [
+   "Q140197733"
+  ],
   "sources": []
  },
  {
@@ -216,12 +191,11 @@
   "sources": []
  },
  {
-  "chain": "Margaritaville",
-  "tier": "novelty",
+  "chain": "True Food Kitchen",
+  "tier": "polished",
   "locations": 0,
   "wikidata": [
-   "Q61893368",
-   "Q6199715"
+   "Q113488682"
   ],
   "sources": []
  },
@@ -258,14 +232,34 @@
   "sources": []
  },
  {
-  "chain": "Village Inn",
-  "tier": "family",
-  "locations": 2,
+  "chain": "Taco Mac",
+  "tier": "casual",
+  "locations": 1,
   "wikidata": [
-   "Q7930659"
+   "Q97355076"
   ],
   "sources": [
-   "national_register_of_historic_places"
+   "openstreetmap"
+  ]
+ },
+ {
+  "chain": "Yard House",
+  "tier": "polished",
+  "locations": 1,
+  "wikidata": [
+   "Q21189156"
+  ],
+  "sources": [
+   "gbfs"
+  ]
+ },
+ {
+  "chain": "Granite City Food & Brewery",
+  "tier": "polished",
+  "locations": 1,
+  "wikidata": [],
+  "sources": [
+   "gbfs"
   ]
  },
  {
@@ -280,17 +274,6 @@
   ]
  },
  {
-  "chain": "North Italia",
-  "tier": "polished",
-  "locations": 7,
-  "wikidata": [
-   "Q140197733"
-  ],
-  "sources": [
-   "openstreetmap"
-  ]
- },
- {
   "chain": "Medieval Times",
   "tier": "novelty",
   "locations": 9,
@@ -299,17 +282,6 @@
   ],
   "sources": [
    "medieval_times"
-  ]
- },
- {
-  "chain": "J. Alexander's",
-  "tier": "polished",
-  "locations": 10,
-  "wikidata": [
-   "Q16997495"
-  ],
-  "sources": [
-   "openstreetmap"
   ]
  },
  {
@@ -366,6 +338,17 @@
   ]
  },
  {
+  "chain": "Smokey Bones",
+  "tier": "casual",
+  "locations": 18,
+  "wikidata": [
+   "Q7545962"
+  ],
+  "sources": [
+   "openstreetmap"
+  ]
+ },
+ {
   "chain": "Kona Grill",
   "tier": "casual",
   "locations": 18,
@@ -385,6 +368,29 @@
   ],
   "sources": [
    "houlihans_us"
+  ]
+ },
+ {
+  "chain": "Margaritaville",
+  "tier": "novelty",
+  "locations": 19,
+  "wikidata": [
+   "Q61893368",
+   "Q6199715"
+  ],
+  "sources": [
+   "openstreetmap"
+  ]
+ },
+ {
+  "chain": "Chevys Fresh Mex",
+  "tier": "casual",
+  "locations": 20,
+  "wikidata": [
+   "Q5094466"
+  ],
+  "sources": [
+   "openstreetmap"
   ]
  },
  {
@@ -412,7 +418,7 @@
  {
   "chain": "Bahama Breeze",
   "tier": "casual",
-  "locations": 26,
+  "locations": 25,
   "wikidata": [
    "Q4842316"
   ],
@@ -421,11 +427,33 @@
   ]
  },
  {
-  "chain": "True Food Kitchen",
-  "tier": "polished",
-  "locations": 32,
+  "chain": "Silver Diner",
+  "tier": "family",
+  "locations": 26,
   "wikidata": [
-   "Q113488682"
+   "Q7516006"
+  ],
+  "sources": [
+   "openstreetmap"
+  ]
+ },
+ {
+  "chain": "Brio Italian Grille",
+  "tier": "polished",
+  "locations": 27,
+  "wikidata": [
+   "Q64055835"
+  ],
+  "sources": [
+   "openstreetmap"
+  ]
+ },
+ {
+  "chain": "Seasons 52",
+  "tier": "polished",
+  "locations": 35,
+  "wikidata": [
+   "Q7441933"
   ],
   "sources": [
    "openstreetmap"
@@ -477,11 +505,11 @@
   ]
  },
  {
-  "chain": "Mimi's Cafe",
+  "chain": "Frisch's Big Boy",
   "tier": "family",
-  "locations": 48,
+  "locations": 47,
   "wikidata": [
-   "Q17022081"
+   "Q5504660"
   ],
   "sources": [
    "openstreetmap"
@@ -496,17 +524,6 @@
   ],
   "sources": [
    "maggianos_little_italy"
-  ]
- },
- {
-  "chain": "Cooper's Hawk Winery & Restaurants",
-  "tier": "polished",
-  "locations": 49,
-  "wikidata": [
-   "Q17511079"
-  ],
-  "sources": [
-   "openstreetmap"
   ]
  },
  {
@@ -543,6 +560,17 @@
   ]
  },
  {
+  "chain": "Old Chicago",
+  "tier": "casual",
+  "locations": 63,
+  "wikidata": [
+   "Q64411347"
+  ],
+  "sources": [
+   "openstreetmap"
+  ]
+ },
+ {
   "chain": "TGI Fridays",
   "tier": "casual",
   "locations": 64,
@@ -565,6 +593,17 @@
   ]
  },
  {
+  "chain": "O'Charley's",
+  "tier": "casual",
+  "locations": 71,
+  "wikidata": [
+   "Q7071703"
+  ],
+  "sources": [
+   "openstreetmap"
+  ]
+ },
+ {
   "chain": "Metro Diner",
   "tier": "family",
   "locations": 71,
@@ -576,9 +615,20 @@
   ]
  },
  {
-  "chain": "Walk-On's",
+  "chain": "On The Border",
   "tier": "casual",
   "locations": 78,
+  "wikidata": [
+   "Q7091305"
+  ],
+  "sources": [
+   "openstreetmap"
+  ]
+ },
+ {
+  "chain": "Walk-On's",
+  "tier": "casual",
+  "locations": 80,
   "wikidata": [],
   "sources": [
    "walk_ons_us"
@@ -598,12 +648,12 @@
  {
   "chain": "Friendly's",
   "tier": "family",
-  "locations": 92,
+  "locations": 87,
   "wikidata": [
    "Q1464513"
   ],
   "sources": [
-   "openstreetmap"
+   "friendlys_us"
   ]
  },
  {
@@ -629,14 +679,14 @@
   ]
  },
  {
-  "chain": "Yard House",
-  "tier": "polished",
-  "locations": 101,
+  "chain": "Chuy's",
+  "tier": "casual",
+  "locations": 98,
   "wikidata": [
-   "Q21189156"
+   "Q5118415"
   ],
   "sources": [
-   "yard_house"
+   "openstreetmap"
   ]
  },
  {
@@ -687,7 +737,7 @@
  {
   "chain": "Miller's Ale House",
   "tier": "casual",
-  "locations": 113,
+  "locations": 112,
   "wikidata": [
    "Q6858987"
   ],
@@ -696,14 +746,15 @@
   ]
  },
  {
-  "chain": "Chuy's",
-  "tier": "casual",
-  "locations": 115,
+  "chain": "Village Inn",
+  "tier": "family",
+  "locations": 125,
   "wikidata": [
-   "Q5118415"
+   "Q7930659"
   ],
   "sources": [
-   "chuys_us"
+   "national_register_of_historic_places",
+   "openstreetmap"
   ]
  },
  {
@@ -715,17 +766,6 @@
   ],
   "sources": [
    "beef_o_bradys"
-  ]
- },
- {
-  "chain": "Mellow Mushroom",
-  "tier": "casual",
-  "locations": 135,
-  "wikidata": [
-   "Q17021360"
-  ],
-  "sources": [
-   "openstreetmap"
   ]
  },
  {
@@ -765,12 +805,23 @@
  {
   "chain": "Ruby Tuesday",
   "tier": "casual",
-  "locations": 164,
+  "locations": 163,
   "wikidata": [
    "Q7376400"
   ],
   "sources": [
    "ruby_tuesday_us"
+  ]
+ },
+ {
+  "chain": "Cheddar's Scratch Kitchen",
+  "tier": "casual",
+  "locations": 164,
+  "wikidata": [
+   "Q5089187"
+  ],
+  "sources": [
+   "openstreetmap"
   ]
  },
  {
@@ -796,17 +847,6 @@
   ]
  },
  {
-  "chain": "Cheddar's Scratch Kitchen",
-  "tier": "casual",
-  "locations": 187,
-  "wikidata": [
-   "Q5089187"
-  ],
-  "sources": [
-   "cheddars_scratch_kitchen"
-  ]
- },
- {
   "chain": "Carrabba's Italian Grill",
   "tier": "casual",
   "locations": 203,
@@ -820,7 +860,7 @@
  {
   "chain": "P.F. Chang's",
   "tier": "polished",
-  "locations": 206,
+  "locations": 205,
   "wikidata": [
    "Q5360181"
   ],
@@ -842,7 +882,7 @@
  {
   "chain": "BJ's Restaurant & Brewhouse",
   "tier": "polished",
-  "locations": 219,
+  "locations": 220,
   "wikidata": [
    "Q4835755"
   ],
@@ -874,6 +914,17 @@
   ]
  },
  {
+  "chain": "First Watch",
+  "tier": "family",
+  "locations": 364,
+  "wikidata": [
+   "Q5454064"
+  ],
+  "sources": [
+   "openstreetmap"
+  ]
+ },
+ {
   "chain": "Bob Evans",
   "tier": "family",
   "locations": 408,
@@ -887,34 +938,22 @@
  {
   "chain": "Red Robin",
   "tier": "casual",
-  "locations": 447,
+  "locations": 452,
   "wikidata": [
    "Q7304886"
   ],
   "sources": [
-   "red_robin"
+   "openstreetmap"
   ]
  },
  {
   "chain": "Red Lobster",
   "tier": "casual",
-  "locations": 481,
+  "locations": 533,
   "wikidata": [
    "Q846301"
   ],
   "sources": [
-   "red_lobster_us"
-  ]
- },
- {
-  "chain": "Cracker Barrel",
-  "tier": "family",
-  "locations": 636,
-  "wikidata": [
-   "Q4492609"
-  ],
-  "sources": [
-   "bmo_us",
    "openstreetmap"
   ]
  },
@@ -930,28 +969,6 @@
   ]
  },
  {
-  "chain": "LongHorn Steakhouse",
-  "tier": "casual",
-  "locations": 656,
-  "wikidata": [
-   "Q3259007"
-  ],
-  "sources": [
-   "longhorn_steakhouse"
-  ]
- },
- {
-  "chain": "First Watch",
-  "tier": "family",
-  "locations": 682,
-  "wikidata": [
-   "Q5454064"
-  ],
-  "sources": [
-   "first_watch"
-  ]
- },
- {
   "chain": "Texas Roadhouse",
   "tier": "casual",
   "locations": 743,
@@ -963,20 +980,9 @@
   ]
  },
  {
-  "chain": "Olive Garden",
-  "tier": "casual",
-  "locations": 875,
-  "wikidata": [
-   "Q3045312"
-  ],
-  "sources": [
-   "openstreetmap"
-  ]
- },
- {
   "chain": "Chili's",
   "tier": "casual",
-  "locations": 1211,
+  "locations": 1210,
   "wikidata": [
    "Q1072948"
   ],
@@ -1000,7 +1006,7 @@
  {
   "chain": "Buffalo Wild Wings",
   "tier": "casual",
-  "locations": 1437,
+  "locations": 1445,
   "wikidata": [
    "Q509255"
   ],
@@ -1034,7 +1040,7 @@
  {
   "chain": "Waffle House",
   "tier": "family",
-  "locations": 2113,
+  "locations": 2117,
   "wikidata": [
    "Q1701206"
   ],
